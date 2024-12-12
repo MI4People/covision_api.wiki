@@ -1,6 +1,6 @@
 # Welcome to the Projects wiki! **WIP!!**
 
-> Authors: Ren, Huilin; Zhu, Houkun; Ju, Xize
+> Authors: Ren, Huilin; Zhu, Houkun; Ju, Xize  
 > Link isn't working now
 
 ## Contents
