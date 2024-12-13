@@ -1,7 +1,7 @@
 # Welcome to the Projects wiki! **WIP!!**
 
 > Authors: Ren, Huilin; Zhu, Houkun; Ju, Xize  
-> Note: Images, files are on another repos.
+> Note: Images, files are on another repos. [Update 13th December 2024]
 
 ## Contents
 1. [**Introduction**](https://github.com/MI4People/covision_api/wiki/1.-Introduction)  
