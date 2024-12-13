@@ -1,4 +1,4 @@
-# Welcome to covision_api wiki!
+# Welcome to the covision_api wiki!
 
 > Authors: Ren, Huilin; Zhu, Houkun; Ju, Xize  
 > Note: Images, files are on another repos. [Update 13th December 2024]
