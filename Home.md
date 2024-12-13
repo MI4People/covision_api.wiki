@@ -1,4 +1,4 @@
-# Welcome to the Projects wiki! **WIP!!**
+# Welcome to the Projects wiki!
 
 > Authors: Ren, Huilin; Zhu, Houkun; Ju, Xize  
 > Note: Images, files are on another repos. [Update 13th December 2024]
