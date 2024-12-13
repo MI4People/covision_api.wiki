@@ -1,7 +1,7 @@
 # Welcome to the Projects wiki! **WIP!!**
 
 > Authors: Ren, Huilin; Zhu, Houkun; Ju, Xize  
-> Link isn't working now
+> Note: Images, files are on another repos.
 
 ## Contents
 1. [**Introduction**](https://github.com/Orangeboi69/Orange1/wiki/1.-Introduction)  
