@@ -21,4 +21,4 @@
 - [_**Appendice**_](https://github.com/MI4People/covision_api/wiki/Appendice)  
     - [Test cases](https://github.com/MI4People/covision_api/wiki/Appendice#test-cases)  
 ---
-> Note: Images, files are on another repos. [Update 13th December 2024]
+> Note: Images, files are on another repos. [Update 21th December 2024]
