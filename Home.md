@@ -1,7 +1,6 @@
 # Welcome to the covision_api wiki!
 
 > Authors: Ren, Huilin; Zhu, Houkun; Ju, Xize  
-> Note: Images, files are on another repos. [Update 13th December 2024]
 
 ## Contents
 1. [**Introduction**](https://github.com/MI4People/covision_api/wiki/1.-Introduction)  
@@ -21,3 +20,5 @@
 5. [**API** - **Testing** and **Debugging**](https://github.com/MI4People/covision_api/wiki/5.-API-%E2%80%90-Testing-and-Debugging)  
 - [_**Appendice**_](https://github.com/MI4People/covision_api/wiki/Appendice)  
     - [Test cases](https://github.com/MI4People/covision_api/wiki/Appendice#test-cases)  
+---
+> Note: Images, files are on another repos. [Update 13th December 2024]
